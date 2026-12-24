@@ -1,0 +1,72 @@
+<h1 align="center">Hi, I'm Thaniga 👋</h1>
+<h3 align="center">Software Engineer · Full-stack & AI applications</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20roles-2ea44f?style=for-the-badge" alt="Open to Software Engineering roles">
+</p>
+
+---
+
+### 🚀 About me
+
+- 💼 Software engineer with **0–2 years of experience**, building **production-style applications** end to end.
+- 🛠️ I care about the parts that make software ready for real users: **tests, security, CI/CD, clean architecture and clear documentation**.
+- 🤖 Currently exploring **AI agents and LLM applications**, with safety rails such as human approval and audit trails.
+- 📚 Strengthening my CS fundamentals in public: see my [CS Fundamentals Handbook](https://github.com/Thaniga1411/cs-fundamentals-handbook).
+- 🎯 **Looking for:** Software Engineer / SDE roles where I can ship features and keep learning.
+
+---
+
+### 🌟 Featured projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| 🛡️ **[BankGuard AI](https://github.com/Thaniga1411/bankguard-ai)** | Agentic banking intelligence platform: fraud, AML, credit-risk and customer agents on the Claude API. Explainable risk engines, human-in-the-loop approval with a four-eyes rule, PII redaction, prompt-injection guardrails and a hash-chained audit log. | TypeScript · Node.js · Fastify · Claude API · Zod · Vitest · Docker |
+| 🌸 **[Bloom & Petal flower shop](https://github.com/Thaniga1411/flower-shop)** | Full-stack e-commerce site with **separate customer and shop-owner logins**. Customers get a cart, checkout and order tracking; the owner gets low-stock alerts, restocking, product management and order fulfilment. Transactional checkout that can't oversell. | Node.js · Express · SQLite · EJS · JWT · Docker |
+| 📘 **[CS Fundamentals Handbook](https://github.com/Thaniga1411/cs-fundamentals-handbook)** | Interview-ready notes on DSA, OOP, DBMS, OS, networks and system design, with tested implementations of 40+ data structures and algorithms. | JavaScript · Node test runner |
+
+**Shared across these projects:** automated tests · GitHub Actions CI · input validation · secure authentication · Docker · detailed READMEs
+
+---
+
+### 🧰 Tech stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+**Backend & AI**
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify">
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs">
+  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+</p>
+
+**Testing & DevOps**
+<p>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thaniga1411&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thaniga1411&layout=compact&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+<p align="center"><i>Thanks for visiting! Feel free to explore my repositories or reach out about opportunities.</i></p>
