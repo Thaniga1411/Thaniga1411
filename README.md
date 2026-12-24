@@ -1,15 +1,17 @@
-<h1 align="center">Hi, I'm Thaniga 👋</h1>
-<h3 align="center">Software Engineer · Full-stack & AI applications</h3>
+<h1 align="center">Hi, I'm Thanigakalanidhi 👋</h1>
+<h3 align="center">Software Engineer · Java · SQL · Full-stack & AI applications</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20roles-2ea44f?style=for-the-badge" alt="Open to Software Engineering roles">
+  <img src="https://img.shields.io/badge/Location-Kanchipuram%2C%20Tamil%20Nadu-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Kanchipuram, Tamil Nadu">
 </p>
 
 ---
 
 ### 🚀 About me
 
-- 💼 Software engineer with **0–2 years of experience**, building **production-style applications** end to end.
+- 🎓 **B.E. Electrical and Electronics Engineering** graduate (2023) who moved into software development.
+- 💼 Software engineer with **0–2 years of experience**, building **production-style applications** end to end with **Java, SQL and JavaScript/TypeScript**.
 - 🛠️ I care about the parts that make software ready for real users: **tests, security, CI/CD, clean architecture and clear documentation**.
 - 🤖 Currently exploring **AI agents and LLM applications**, with safety rails such as human approval and audit trails.
 - 📚 Strengthening my CS fundamentals in public: see my [CS Fundamentals Handbook](https://github.com/Thaniga1411/cs-fundamentals-handbook).
@@ -33,6 +35,7 @@
 
 **Languages**
 <p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" alt="SQL">
@@ -69,9 +72,17 @@
 
 ---
 
+### 🎓 Education
+
+**Bachelor of Engineering (B.E.), Electrical and Electronics Engineering**<br>
+Rajalakshmi Engineering College, Chennai · Graduated **2023**
+
+---
+
 ### 📫 Contact
 
 <p>
+  <a href="https://www.linkedin.com/in/thanigakalanidhi-javadeveloper-sql/"><img src="https://img.shields.io/badge/LinkedIn-Thanigakalanidhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:thanigakalanidhi1411@gmail.com"><img src="https://img.shields.io/badge/Email-thanigakalanidhi1411%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Thaniga1411"><img src="https://img.shields.io/badge/GitHub-Thaniga1411-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
