@@ -69,4 +69,13 @@
 
 ---
 
+### 📫 Contact
+
+<p>
+  <a href="mailto:thanigakalanidhi1411@gmail.com"><img src="https://img.shields.io/badge/Email-thanigakalanidhi1411%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Thaniga1411"><img src="https://img.shields.io/badge/GitHub-Thaniga1411-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+---
+
 <p align="center"><i>Thanks for visiting! Feel free to explore my repositories or reach out about opportunities.</i></p>
