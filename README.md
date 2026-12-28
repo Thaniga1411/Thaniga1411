@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Thanigakalanidhi 👋</h1>
-<h3 align="center">Software Engineer · Java · SQL · Full-stack & AI applications</h3>
+<h3 align="center">Java Full Stack Developer · Spring Boot · React · SQL · AI applications</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20roles-2ea44f?style=for-the-badge" alt="Open to Software Engineering roles">
-  <img src="https://img.shields.io/badge/Location-Kanchipuram%2C%20Tamil%20Nadu-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Kanchipuram, Tamil Nadu">
+  <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Bangalore, India">
 </p>
 
 ---
@@ -11,7 +11,8 @@
 ### 🚀 About me
 
 - 🎓 **B.E. Electrical and Electronics Engineering** graduate (2023) who moved into software development.
-- 💼 Software engineer with **0–2 years of experience**, building **production-style applications** end to end with **Java, SQL and JavaScript/TypeScript**.
+- 💼 **Project Engineer at Wipro** since March 2025, with L2 support and Salesforce platform exposure.
+- ☕ I build full-stack projects with **Java, Spring Boot, React and SQL**.
 - 🛠️ I care about the parts that make software ready for real users: **tests, security, CI/CD, clean architecture and clear documentation**.
 - 🤖 Currently exploring **AI agents and LLM applications**, with safety rails such as human approval and audit trails.
 - 📚 Strengthening my CS fundamentals in public: see my [CS Fundamentals Handbook](https://github.com/Thaniga1411/cs-fundamentals-handbook).
@@ -23,11 +24,12 @@
 
 | Project | What it is | Tech |
 |---|---|---|
+| 🏦 **[Loan Management System](https://github.com/Thaniga1411/loan-management-system)** | Spring Boot microservices with a React frontend. Customers get EMI quotes, apply and follow a repayment schedule; loan officers approve or reject. JWT roles, an affordability rule and optimistic locking. | Java 21 · Spring Boot · Spring Cloud Gateway · Eureka · Feign · JPA · React · MySQL · Docker |
 | 🛡️ **[BankGuard AI](https://github.com/Thaniga1411/bankguard-ai)** | Agentic banking intelligence platform: fraud, AML, credit-risk and customer agents on the Claude API. Explainable risk engines, human-in-the-loop approval with a four-eyes rule, PII redaction, prompt-injection guardrails and a hash-chained audit log. | TypeScript · Node.js · Fastify · Claude API · Zod · Vitest · Docker |
 | 🌸 **[Bloom & Petal flower shop](https://github.com/Thaniga1411/flower-shop)** | Full-stack e-commerce site with **separate customer and shop-owner logins**. Customers get a cart, checkout and order tracking; the owner gets low-stock alerts, restocking, product management and order fulfilment. Transactional checkout that can't oversell. | Node.js · Express · SQLite · EJS · JWT · Docker |
 | 📘 **[CS Fundamentals Handbook](https://github.com/Thaniga1411/cs-fundamentals-handbook)** | Interview-ready notes on DSA, OOP, DBMS, OS, networks and system design, with tested implementations of 40+ data structures and algorithms. | JavaScript · Node test runner |
 
-**Shared across these projects:** automated tests · GitHub Actions CI · input validation · secure authentication · Docker · detailed READMEs
+**Shared across the applications:** automated tests · GitHub Actions CI · input validation · authentication · Docker · detailed READMEs
 
 ---
 
@@ -43,8 +45,11 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
 </p>
 
-**Backend & AI**
+**Backend, frontend & AI**
 <p>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
   <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify">
@@ -69,6 +74,17 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thaniga1411&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thaniga1411&layout=compact&hide_border=true" alt="Top languages">
 </p>
+
+---
+
+### 📜 Certifications
+
+- AWS Certified Data Engineer – Associate
+- AWS Certified AI Practitioner
+- AWS Certified Cloud Practitioner
+- Microsoft Certified: AI Agent Builder Associate
+- Claude Certified Developer – Foundations
+- GitHub Copilot
 
 ---
 
