@@ -99,7 +99,7 @@ Rajalakshmi Engineering College, Chennai · Graduated **2023**
 
 <p>
   <a href="https://www.linkedin.com/in/thanigakalanidhi-javadeveloper-sql/"><img src="https://img.shields.io/badge/LinkedIn-Thanigakalanidhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:thanigakalanidhi1411@gmail.com"><img src="https://img.shields.io/badge/Email-thanigakalanidhi1411%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:thaniga.kalanidhis20@gmail.com"><img src="https://img.shields.io/badge/Email-thaniga.kalanidhis20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Thaniga1411"><img src="https://img.shields.io/badge/GitHub-Thaniga1411-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
